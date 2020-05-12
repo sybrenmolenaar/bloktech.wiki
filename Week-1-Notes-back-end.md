@@ -47,5 +47,8 @@ To make it all move faster, the byte code together with the generated type feedb
 
 In order to reduce the time it takes to interpret the code, optimized machine code only handles the cases the engine has seen before while running the bytecode. 
 
+# Class
+app.get('/',callback)
+
 
 
