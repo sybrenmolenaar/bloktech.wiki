@@ -23,7 +23,7 @@ Existing apps and sites on "music dating"
 * Musx: social-media platform for music. Connects people through music. Free. 
 
 ## Style guide 
-[https://drive.google.com/open?id=17g3h9FyFBPIiR4-rPhkZwVGqv3e8zf7G](Link to style guide MusicLovers)
+[https://drive.google.com/drive/u/0/my-drive](Link to styleguide MusicLovers)
 
 
 
