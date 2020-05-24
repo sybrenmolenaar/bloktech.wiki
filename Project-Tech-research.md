@@ -22,8 +22,13 @@ Existing apps and sites on "music dating"
 * Vampr: Uses "Tinder-cards". Meant for musicians and music lovers. Friendly. Free. 
 * Musx: social-media platform for music. Connects people through music. Free. 
 
+## Logo
+https://github.com/sybrenmolenaar/bloktech/blob/master/images/logomusiclovers.png?raw=true
+
 ## Style guide 
-[https://drive.google.com/drive/u/0/my-drive](Link to styleguide MusicLovers)
+https://github.com/sybrenmolenaar/bloktech/blob/master/images/styleguide_musiclovers_small.png?raw=true
+
+
 
 
 
