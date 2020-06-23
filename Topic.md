@@ -41,10 +41,8 @@ This is the way we have inplemented bcrypt in our project:
 
 
 ### sources:
+Oracle. (n.d.). Password Hashing. Password Hashing, Oracle Docs. Retrieved June 20, 2020, from https://docs.oracle.com/cd/E26180_01/Platform.94/ATGPersProgGuide/html/s0506passwordhashing01.html#:~:text=Hashing%20performs%20a%20one%2Dway,back%20into%20the%20original%20password.
 
-https://docs.oracle.com/cd/E26180_01/Platform.94/ATGPersProgGuide/html/s0506passwordhashing01.html#:~:text=Hashing%20performs%20a%20one%2Dway,back%20into%20the%20original%20password.
+Kauffman, L. (2013, September 5). About Secure Password Hashing « Stack Exchange Security Blog. Retrieved June 20, from 2020 Security.Blogoverflow.Com. https://security.blogoverflow.com/2013/09/about-secure-password-hashing/#:%7E:text=Passwords%20should%20be%20hashed%20with,providing%20most%20security%20is%20bcrypt.
 
-About secure password hashing, L.Kauffman. geraadpleegd op: 20/06/2020.
-https://security.blogoverflow.com/2013/09/about-secure-password-hashing/#:~:text=Passwords%20should%20be%20hashed%20with,providing%20most%20security%20is%20bcrypt.
-
-https://auth0.com/blog/hashing-in-action-understanding-bcrypt/
+Arias, D. (2018, May 31). Hashing in Action: Understanding bcrypt. Auth0. Retrieved June 20, 2020, from https://auth0.com/blog/hashing-in-action-understanding-bcrypt/
