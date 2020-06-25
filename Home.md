@@ -1,1 +1,2 @@
-Welcome to the bloktech wiki!
+Welcome to my wiki of Project Tech!
+
